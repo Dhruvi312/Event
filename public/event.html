@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VibePulse - Neon Synapse 2.0</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+    <link href="./css/output.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .glass-nav {
+            background-color: rgba(6, 14, 32, 0.4);
+            backdrop-filter: blur(30px);
+        }
+        .grid-bg {
+            background-size: 30px 30px;
+            background-image: 
+                linear-gradient(to right, rgba(163, 166, 255, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(163, 166, 255, 0.05) 1px, transparent 1px);
+        }
+    </style>
+</head>
+<body class="bg-[#060e20] text-white font-sans min-h-screen pb-32">
+
+    <!-- Simple Nav -->
+    <nav class="fixed top-0 w-full z-50 glass-nav border-b border-[#40485d]/15 h-16 flex items-center px-6">
+        <a href="index.html" class="mr-4 p-2 rounded-full hover:bg-[#192540] transition-colors">
+            <i data-lucide="arrow-left" class="w-5 h-5 text-white"></i>
+        </a>
+        <span class="font-display font-bold text-xl tracking-tight text-white mr-auto">Vibe<span class="text-[#34b5fa]">Pulse</span></span>
+        
+        <div class="hidden md:flex items-center gap-8 font-medium text-sm mr-auto ml-10">
+            <a href="index.html" class="text-[#a3aac4] hover:text-white transition-colors">Discover</a>
+            <a href="vibe-check.html" class="text-[#a3aac4] hover:text-white transition-colors">Vibe Check</a>
+            <a href="inbox.html" class="text-[#a3a6ff] border-b-2 border-[#a3a6ff] pb-1 shadow-[0_4px_15px_-3px_rgba(163,166,255,0.4)]">Matches</a>
+            <a href="inbox.html" class="text-[#a3aac4] hover:text-white transition-colors">Inbox</a>
+        </div>
+        
+        <div class="flex items-center gap-4">
+             <button class="text-[#a3aac4] hover:text-white transition-colors relative">
+                <i data-lucide="bell" class="w-5 h-5"></i>
+            </button>
+            <div class="w-8 h-8 rounded-full bg-surface border border-[#40485d]"></div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="pt-20 px-6 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 relative">
+        
+        <!-- Left Column -->
+        <div class="lg:col-span-8 space-y-8">
+            <!-- Hero Image Header -->
+            <div class="relative w-full h-[500px] rounded-[2rem] overflow-hidden bg-gradient-to-b from-[#1f2b49] to-[#060e20]">
+                <!-- Image simulation -->
+                <div class="absolute inset-0 bg-[#091328] bg-opacity-60 flex items-center justify-center">
+                    <div class="w-[80%] h-full bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-[#34b5fa]/20 via-[#060e20] to-[#060e20]"></div>
+                </div>
+                
+                <div class="absolute bottom-0 left-0 w-full p-10 bg-gradient-to-t from-[#060e20] via-[#060e20]/80 to-transparent">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-sm bg-[#ffb148]/20 text-[#ffb148] text-[11px] font-bold tracking-wider uppercase backdrop-blur-md mb-4">
+                        Live Now
+                    </span>
+                    <h1 class="text-5xl font-display font-bold leading-[1.1] tracking-tight">NEON<br/>SYNAPSE 2.0</h1>
+                </div>
+            </div>
+
+            <!-- Vibe Summary Overlapping Card -->
+            <div class="relative -mt-16 mx-6 bg-[#0f1930]/80 backdrop-blur-xl border border-[#40485d]/30 rounded-3xl p-8 shadow-electric-ambient z-10 border-l-[3px] border-l-[#ffb148]">
+                <h3 class="flex items-center gap-2 font-display font-bold text-lg mb-6 text-white">
+                    <i data-lucide="bar-chart-2" class="w-5 h-5 text-[#ffb148]"></i> Vibe Summary
+                </h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div>
+                        <span class="text-[10px] font-bold text-[#a3aac4] tracking-widest uppercase block mb-1">Energy Level</span>
+                        <span class="text-xl font-semibold text-[#a3a6ff]">Intense</span>
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold text-[#a3aac4] tracking-widest uppercase block mb-1">Crowd Density</span>
+                        <span class="text-xl font-semibold text-[#34b5fa]">High</span>
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold text-[#a3aac4] tracking-widest uppercase block mb-1">Audio Profile</span>
+                        <span class="text-xl font-semibold text-[#ffb148]">Techno</span>
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold text-[#a3aac4] tracking-widest uppercase block mb-1">Duration</span>
+                        <span class="text-xl font-semibold text-white">8 Hours</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- About -->
+            <div class="px-6 space-y-4">
+                <h2 class="text-2xl font-display font-bold">About the Experience</h2>
+                <p class="text-[#a3aac4] leading-relaxed text-sm md:text-base pr-8">
+                    Step into a multi-sensory journey where architecture meets light. Neon Synapse 2.0 isn't just an event; it's a data-driven immersive space designed to synchronize your pulse with the room's frequency. Featuring global pioneers in visual synthesis and dark-tempo electronics.
+                </p>
+            </div>
+
+            <!-- AR Venue Analysis -->
+            <div class="bg-[#091328] rounded-3xl p-6 border border-[#40485d]/15 mx-6 overflow-hidden relative grid-bg">
+                <div class="flex items-center justify-between mb-8 z-10 relative">
+                    <div class="bg-[#192540] px-4 py-1.5 rounded-full text-[10px] font-mono tracking-widest text-[#a3aac4] border border-[#40485d]/30 flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-[#a3a6ff] animate-pulse"></span>
+                        AR_VENUE_ANALYSIS :: LIVE_FEED
+                    </div>
+                    <div class="flex gap-2">
+                        <button class="w-8 h-8 rounded-full bg-[#192540] flex items-center justify-center border border-[#40485d]/30"><i data-lucide="layers" class="w-4 h-4 text-[#a3a6ff]"></i></button>
+                        <button class="w-8 h-8 rounded-full bg-[#192540] flex items-center justify-center border border-[#40485d]/30"><i data-lucide="maximize" class="w-4 h-4 text-[#a3aac4]"></i></button>
+                    </div>
+                </div>
+                <!-- Abstract radar/map area -->
+                <div class="h-48 border border-[#40485d]/30 rounded-xl relative flex justify-center items-center bg-[#060e20]/50 backdrop-blur-sm z-10 mb-8">
+                    <div class="absolute top-4 right-4 text-[9px] text-[#ff4b72] font-mono bg-[#ff4b72]/10 px-2 py-0.5 rounded">PEAK ZONE</div>
+                    <!-- simple abstract shape -->
+                    <div class="w-32 h-32 border-b-0 border border-[#34b5fa]/50 flex justify-center items-end" style="transform: perspective(200px) rotateX(45deg);">
+                        <div class="w-16 h-16 border border-[#a3a6ff]/50 rounded-full mb-8"></div>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-3 gap-4 z-10 relative">
+                    <div>
+                        <div class="flex justify-between text-[8px] font-bold tracking-widest text-[#a3aac4] uppercase mb-1"><span>Density</span></div>
+                        <div class="h-1 w-full bg-[#192540] rounded-full"><div class="h-full bg-[#34b5fa] w-[70%]"></div></div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-[8px] font-bold tracking-widest text-[#a3aac4] uppercase mb-1"><span>Temperature</span></div>
+                        <div class="h-1 w-full bg-[#192540] rounded-full"><div class="h-full bg-[#ffb148] w-[40%]"></div></div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-[8px] font-bold tracking-widest text-[#a3aac4] uppercase mb-1"><span>Sound Purity</span></div>
+                        <div class="h-1 w-full bg-[#192540] rounded-full"><div class="h-full bg-[#a3a6ff] w-[90%]"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="lg:col-span-4 space-y-6">
+            
+            <!-- Context Images -->
+            <div class="h-64 rounded-[2rem] bg-gradient-to-t from-[#091328] to-[#1f2b49] overflow-hidden relative">
+                 <div class="absolute bottom-0 w-full flex justify-around opacity-30 pb-4">
+                     <i data-lucide="user" class="w-16 h-32 text-black"></i>
+                     <i data-lucide="user" class="w-16 h-32 text-black scale-110"></i>
+                     <i data-lucide="user" class="w-16 h-32 text-black"></i>
+                 </div>
+            </div>
+
+            <div class="h-64 rounded-[2rem] bg-[#091328] relative flex items-center justify-center overflow-hidden">
+                <div class="w-40 h-40 bg-red-900/40 rounded-full blur-2xl absolute"></div>
+                <div class="z-10 text-center">
+                    <span class="text-white font-bold tracking-widest text-sm uppercase relative z-10 border-b border-white pb-1">+12 PHOTOS</span>
+                </div>
+            </div>
+
+            <!-- Matches List -->
+            <div class="space-y-4 pt-4">
+                 <!-- Match 1 -->
+                 <div class="flex items-center gap-4 bg-[#091328] p-4 rounded-xl border border-transparent hover:border-[#40485d]/30 transition-colors cursor-pointer">
+                     <div class="relative">
+                         <div class="w-12 h-12 rounded-full bg-gradient-to-tr from-[#34b5fa] to-[#a3a6ff] p-[2px]">
+                             <div class="w-full h-full bg-[#060e20] rounded-full"></div>
+                         </div>
+                         <div class="absolute -bottom-1 -right-1 bg-[#192540] text-[8px] font-bold px-1.5 py-0.5 rounded-sm border border-[#060e20]">PRO</div>
+                     </div>
+                     <div class="flex-1">
+                         <h4 class="font-bold text-sm">Alex M.</h4>
+                         <p class="text-[#a3aac4] text-xs">Electronic Music Producer</p>
+                     </div>
+                     <div class="text-right">
+                         <span class="block text-xl font-display font-bold text-[#34b5fa]">95%</span>
+                         <span class="text-[8px] uppercase tracking-widest text-[#a3aac4]">Match</span>
+                     </div>
+                 </div>
+
+                 <!-- Match 2 -->
+                 <div class="flex items-center gap-4 bg-[#091328] p-4 rounded-xl border border-transparent hover:border-[#40485d]/30 transition-colors cursor-pointer">
+                     <div class="relative">
+                         <div class="w-12 h-12 rounded-full border-2 border-[#ffb148] flex items-center justify-center overflow-hidden">
+                             <i data-lucide="user" class="w-6 h-6 text-[#ffb148]"></i>
+                         </div>
+                     </div>
+                     <div class="flex-1">
+                         <h4 class="font-bold text-sm">Elena R.</h4>
+                         <p class="text-[#a3aac4] text-xs">Festival Enthusiast</p>
+                     </div>
+                     <div class="text-right">
+                         <span class="block text-xl font-display font-bold text-[#ffb148]">89%</span>
+                         <span class="text-[8px] uppercase tracking-widest text-[#a3aac4]">Match</span>
+                     </div>
+                 </div>
+
+                 <button class="w-full py-4 text-sm font-semibold text-[#a3aac4] border border-[#40485d]/30 rounded-xl hover:bg-[#192540] hover:text-white transition-colors">
+                     See All 2.4k Guests
+                 </button>
+            </div>
+
+            <!-- Pulse Advantage -->
+            <div class="bg-[#091328] rounded-2xl p-6 border border-[#a3a6ff]/20 relative overflow-hidden">
+                <div class="absolute -right-4 -top-4 w-24 h-24 bg-[#a3a6ff]/10 rounded-full blur-2xl"></div>
+                <h4 class="text-[10px] font-bold text-[#a3a6ff] uppercase tracking-widest mb-3">Pulse Advantage</h4>
+                <p class="text-sm text-[#a3aac4] mb-4">You have 48 mutual connections attending this event.</p>
+                <div class="flex -space-x-2">
+                    <div class="w-8 h-8 rounded-full bg-[#192540] border-2 border-[#091328]"></div>
+                    <div class="w-8 h-8 rounded-full bg-[#1f2b49] border-2 border-[#091328]"></div>
+                    <div class="w-8 h-8 rounded-full bg-[#34b5fa]/20 border-2 border-[#091328] flex items-center justify-center text-[10px] font-bold text-[#34b5fa]">+45</div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Floating Action Bar -->
+    <div class="fixed bottom-8 left-1/2 -translate-x-1/2 w-full max-w-2xl px-6 z-50">
+        <div class="bg-[#0f1930]/90 backdrop-blur-xl border border-[#40485d]/50 p-3 rounded-full flex items-center justify-between shadow-electric-ambient">
+            <div class="pl-4 flex flex-col justify-center">
+                <span class="text-[10px] font-bold uppercase tracking-widest text-[#a3aac4]">Standard Entry</span>
+                <div class="font-display font-bold text-xl leading-none">
+                    $45.00 <span class="text-sm font-sans font-normal text-[#a3aac4]">/ person</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-3">
+                <button class="hover:bg-[#192540] px-5 py-3 rounded-full font-semibold text-sm transition-colors text-white border border-transparent">
+                    Share
+                </button>
+                 <button class="bg-gradient-to-r from-[#a3a6ff] to-[#34b5fa] text-[#060e20] px-6 py-3 rounded-full font-bold text-sm hover:shadow-[0_0_20px_rgba(163,166,255,0.4)] transition-all">
+                    Get Tickets & Match
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
